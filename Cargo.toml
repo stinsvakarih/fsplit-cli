@@ -1,0 +1,9 @@
+[package]
+name = "fsplit-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["Paige Bishop"]
+description = "Quote-aware splitter for delimited records"
+license = "MIT"
+
+[dependencies]
